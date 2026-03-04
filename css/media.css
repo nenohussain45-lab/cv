@@ -1,0 +1,189 @@
+@media (min-width: 250px) and (max-width:676px) {
+    .get-new-form .new-form {
+        /* width: 80%; */
+        /* padding: 0; */
+    }
+    .get-new-form .new-form .fa-close {
+        padding: 10px !important;
+        position: absolute;
+    }
+    .get-new-form .form {
+        width: 100%;
+        flex-direction: column;
+    }
+    .get-new-form .form form {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    .get-new-form .form form h3 {
+        font-size: 16px;
+    }
+    .get-new-form .form form input {
+        width: fit-content;
+        margin: auto;
+    }
+    .get-new-form .form form input[type="submit"] {
+        padding: 7px 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .get-new-form .form .get {
+        display: none;
+    }
+    header {
+        width: 100%;
+    }
+    header .logo {
+        width: 100px;
+        margin-right: 10px;
+    }
+    header .fa-bars {
+        margin-right: 15px;
+        font-size: 20px;
+        padding: 8px;
+        cursor: pointer;
+        display: block;
+    }
+    header ul {
+        z-index: 23;
+        position: absolute;
+        top: 50px;
+        visibility: hidden;
+        opacity: 0;
+        transition: all .2s;
+        right: 15px;
+        border-radius: 10px;
+        background: #fff;
+        box-shadow: 0 0 10px #ddd;
+        display: flex;
+        /* width: fit-content; */
+        flex-direction: column;
+        overflow: hidden;
+        padding-right: -10;
+    }
+    header ul a {
+        padding: 7px;
+        width: 100%;
+        margin: auto;
+    }
+    header ul a:hover {
+        background: #0f0;
+        width: 100%;
+        color: #fff;
+    }
+    header .btn1 {
+        display: none;
+    }
+    header .fa-user {
+        font-size: 20px;
+        padding: 8px;
+        cursor: pointer;
+        margin-left: 15px;
+        color: #0f0;
+        display: block;
+    }
+    .contint {
+        margin-top: 30px;
+        text-align: center;
+        flex-direction: column-reverse;
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+    .contint .img img {
+        width: 80%;
+    }
+    .contint .contint-text h3 {
+        font-size: 20px;
+    }
+    .contint .contint-text p {
+        width: fit-content;
+    }
+    .contint .contint-text .btn2 {
+        padding: 3px 10px;
+    }
+    .contint .contint-text .btn3 {
+        padding: 3px 10px;
+    }
+    .servies {
+        padding-left: 0;
+        padding-right: 0;
+        width: 100%;
+    }
+    .about {
+        box-sizing: border-box;
+        flex-direction: column;
+        text-align: center;
+        /* width: 100%; */
+    }
+    .about .about-text {
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .about .about-text h3 {
+        font-size: 25px;
+    }
+    .about .about-text p {
+        width: 230px;
+        text-align: center;
+    }
+    .about img {
+        width: 50%;
+    }
+    .about .about-text p {
+        margin: auto;
+        text-align: center;
+    }
+    .about .about-text ul {
+        margin: auto;
+        margin-top: 10px;
+        text-align: center;
+        flex-direction: column;
+    }
+    .about .about-text button {
+        padding: 5px 8px;
+        margin-top: 10px;
+    }
+    .comment {
+        width: 90%;
+    }
+    .comment .comment-title h3 {
+        font-size: 20px;
+    }
+    .comment .comment-title p {
+        font-size: 14px;
+        width: fit-content;
+    }
+    .subscrip h3 {
+        font-size: 18px;
+    }
+    .subscrip p {
+        font-size: 13px;
+    }
+    .subscrip input {
+        width: 150px;
+        font-size: 14px;
+    }
+    .subscrip .btn7 {
+        width: 70px;
+    }
+    .my {
+        padding-top: 50px;
+        width: 100%;
+        border-radius: 0;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+    .my img {
+        margin-top: 20px;
+        width: 200px;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+
+}
